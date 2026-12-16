@@ -4,6 +4,8 @@
 
 [بالعربية](README.ar.md) · [Run in Google Colab](https://colab.research.google.com/github/Omarhamdii87/egypt-grid-emission-factor/blob/main/egypt-grid-factor.ipynb) · [Read the notebook](egypt-grid-factor.ipynb) · [Download the two rows](generation.csv)
 
+[Try the two-person exercise](https://omarhamdii87.github.io/egypt-grid-emission-factor/) · [Print the worksheet and answer key](https://omarhamdii87.github.io/egypt-grid-emission-factor/worksheet.pdf)
+
 **Why does the same 500,000 kWh give 194.69 tonnes in one calculation and 224.51 in another?**
 
 I kept the emissions from 56 Egyptian thermal plants fixed at 93,487,828.9 tonnes of CO₂e for 2024/25. I changed only the electricity generation I divided them by. The thermal average leaves out electricity from other sources, so each kWh carries more of that same total.

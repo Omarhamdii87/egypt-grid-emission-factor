@@ -4,6 +4,8 @@
 
 [English](README.md) · [جرّب الحساب في المتصفح](https://omarhamdy.com/ar/research/#grid-test) · [دفتر بايثون](egypt-grid-factor.ipynb) · [بيانات المثال](generation.csv)
 
+[جرّب التمرين مع زميل](https://omarhamdii87.github.io/egypt-grid-emission-factor/ar/) · [اطبع التمرين وورقة الإجابة](https://omarhamdii87.github.io/egypt-grid-emission-factor/ar/worksheet.pdf)
+
 **كيف يعطي استهلاك 500 ألف كيلووات ساعة 194.69 طنًا في حساب و224.51 طنًا في حساب آخر؟**
 
 ثبّتُّ انبعاثات 56 محطة حرارية في مصر عند 93,487,828.9 طنًا من مكافئ ثاني أكسيد الكربون في العام المالي 2024/25. غيّرت فقط كمية الكهرباء التي قسمت عليها هذا الرقم.
