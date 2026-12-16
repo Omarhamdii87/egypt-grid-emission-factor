@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Did emissions really fall by 13%? | Omar Hamdy</title>
+<meta name="description" content="A two-person exercise using Egypt’s 2024/25 grid data. Check a claim about 500,000 kWh, compare the calculations and print the answer key.">
+<link rel="canonical" href="https://omarhamdii87.github.io/egypt-grid-emission-factor/">
+<link rel="alternate" hreflang="en" href="https://omarhamdii87.github.io/egypt-grid-emission-factor/"><link rel="alternate" hreflang="ar" href="https://omarhamdii87.github.io/egypt-grid-emission-factor/ar/"><link rel="alternate" hreflang="x-default" href="https://omarhamdii87.github.io/egypt-grid-emission-factor/">
+<meta property="og:title" content="Did emissions really fall by 13%?"><meta property="og:description" content="A two-person exercise using Egypt’s 2024/25 grid data. Check a claim about 500,000 kWh, compare the calculations and print the answer key."><meta property="og:url" content="https://omarhamdii87.github.io/egypt-grid-emission-factor/"><meta property="og:image" content="https://raw.githubusercontent.com/Omarhamdii87/egypt-grid-emission-factor/main/grid-cover.png">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="sheet.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Did emissions really fall by 13%?", "description": "A two-person exercise using Egypt’s 2024/25 grid data. Check a claim about 500,000 kWh, compare the calculations and print the answer key.", "url": "https://omarhamdii87.github.io/egypt-grid-emission-factor/", "inLanguage": "en", "author": {"@type": "Person", "name": "Omar Hamdy", "url": "https://omarhamdy.com/", "sameAs": "https://orcid.org/0009-0007-6613-8968"}, "learningResourceType": "exercise", "isBasedOn": "https://omarhamdy.com/research/paper-a-egypt-grid-factor.pdf#page=3", "image": "https://raw.githubusercontent.com/Omarhamdii87/egypt-grid-emission-factor/main/grid-cover.png", "isAccessibleForFree": true}</script>
+</head><body>
+<header><a class="author" href="https://omarhamdy.com/">Omar Hamdy<i>.</i></a>
+<nav><a href="ar/" lang="ar" hreflang="ar">العربية</a><a href="worksheet.pdf">Print worksheet <small>PDF</small></a></nav></header>
+<main><article>
+<div class="opening">
+<div><p class="label">Egypt  /  Electricity  /  2024/25</p>
+<h1>Did emissions really fall by 13%?</h1>
+<p class="lead">Two analysts read the same meter for the same year. One reports a saving. What would you check before signing?</p>
+<div class="comparison">
+<div>First file<strong dir="ltr">224.51</strong></div>
+<div>Second file<strong dir="ltr">194.69</strong></div>
+</div>
+<p class="unit">Tonnes of CO₂e for the same 500,000 kWh</p>
+<a class="start" href="#check">Check the evidence ↓</a>
+</div><img src="nile.svg" width="580" height="640" alt="An electricity pylon and Cairo Tower beside the Nile"></div>
+<section id="check"><p class="label">Pair exercise  /  01</p>
+<h2>Which file used which figure?</h2>
+<p>One person takes each file. Both start with 93,487,828.9 tonnes of CO₂e from 56 thermal plants. Choose the electricity figure that reproduces your result.</p>
+<table><thead><tr><th>Electricity covered</th><th>Generation in GWh</th></tr></thead>
+<tbody><tr><td>All generation</td><td><bdi>240,091.40</bdi></td></tr><tr><td>Thermal only</td><td><bdi>208,202.12</bdi></td></tr></tbody></table>
+<p>Divide tonnes by GWh to get grams per kWh. Round to two decimal places. Multiply by 500,000 and divide by one million to get tonnes for the meter reading.</p>
+<p class="write">What changed between the files?</p>
+</section>
+<section class="answer"><p class="label">Answer key  /  02</p>
+<details><summary>Compare your answers</summary>
+<h2>Only the divisor changed.</h2>
+<p>The first analyst divided by thermal generation alone. The second spread the same emissions across all generation. A larger divisor gives a smaller result per kWh.</p>
+<table><thead><tr><th>File</th><th><bdi>g CO₂e/kWh</bdi></th><th><bdi>t CO₂e</bdi></th></tr></thead>
+<tbody><tr><td>First</td><td>449.02</td><td>224.51</td></tr>
+<tr><td>Second</td><td>389.38</td><td>194.69</td></tr></tbody></table>
+<p>The gap is 29.82 tonnes, about 13.3% of the first figure. Neither file establishes a reduction. Both describe one period.</p>
+<h3>A note to send back</h3>
+<blockquote>Please send the year, gases and sources of generation behind each factor. Can we compare two periods on the same basis?</blockquote>
+<p>The meter reading is illustrative. Choosing a reporting factor depends on the purpose of the calculation.</p>
+</details></section>
+</article></main>
+<footer><p>Source · Omar Hamdy, <a href="https://omarhamdy.com/research/paper-a-egypt-grid-factor.pdf#page=3">Egypt grid working paper, page 3</a>, 7 December 2026</p>
+<nav><a href="https://github.com/Omarhamdii87/egypt-grid-emission-factor/blob/main/generation.csv">Two source rows <small>CSV</small></a>
+<a href="https://github.com/Omarhamdii87/egypt-grid-emission-factor/blob/main/egypt-grid-factor.ipynb">Python notebook</a>
+<a href="https://omarhamdy.com/speaking/">Invite Omar to teach this</a></nav></footer>
+<script>const key=document.querySelector('details');let wasOpen;addEventListener('beforeprint',()=>{wasOpen=key.open;key.open=true});addEventListener('afterprint',()=>key.open=wasOpen)</script>
+</body></html>

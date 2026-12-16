@@ -1,0 +1,63 @@
+/* Hallmark · shape: teaching sheet · genre: editorial · theme: brand · hero: comparison · nav: language and print · footer: sources · signature: engraved Nile pylon
+ * axes: editorial, paper, restrained · posture: restrained · contrast: pass · fold: pass · v1 */
+/* Critique: the pylon locates the exercise in Cairo. The answer belongs below the fold. */
+:root{--paper:#F1F4F0;--ink:#0f251e;--green:#205842;--rule:#94ab9d;--red:#b42227;--sans:ibm-plex-sans-arabic,ibm-plex-sans,sans-serif;--display:noto-naskh-arabic,bodoni-moda,serif;--mono:ibm-plex-mono,monospace}
+*{box-sizing:border-box}
+html,body{overflow-x:clip;background:var(--paper);color:var(--ink);margin:0;font:400 18px/1.55 var(--sans)}
+header,main,footer{width:min(90%,1100px);margin:auto}
+header,nav,.comparison,footer{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+header,footer{padding-block:20px;border-bottom:1px solid var(--green);font-size:16px}
+a{color:var(--green);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--green);outline-offset:5px}
+.author,h1,h2,strong{font:600 1.6rem/1.1 var(--display);text-decoration:none;color:var(--ink);overflow-wrap:break-word;min-width:0}
+i{color:var(--red);font-style:normal}
+.opening{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);align-items:center;gap:3%;padding-block:40px;border-bottom:3px double var(--green)}
+img{width:100%;height:auto;display:block}
+.label,small{font:600 .92rem/1.55 var(--sans);color:var(--green);margin:0;}
+:lang(ar).label{font:600 .96rem/1.6 var(--sans);letter-spacing:0}
+h1,h2{text-wrap:balance}
+a:active,summary:active{opacity:.75}
+h1{font-size:clamp(2.35rem,4.6vw,3.9rem);margin:20px 0}
+h2{font-size:clamp(1.85rem,3vw,2.7rem);margin:16px 0}
+:lang(ar):is(h1,h2){line-height:1.35}
+.lead{font-size:1.12rem;max-width:48ch}
+.comparison{border-block:1px solid var(--rule);padding-block:16px;justify-content:start;gap:0}
+.comparison div{width:50%;font-size:.93rem;color:var(--green)}
+.comparison div+div{border-inline-start:1px solid var(--rule);padding-inline-start:8%}
+strong{display:block;font-size:clamp(1.85rem,3.2vw,2.8rem);font-variant-numeric:tabular-nums;margin-top:4px}
+:lang(ar) strong{text-align:right}
+.unit{font-size:.93rem;margin:.6rem 0 1rem}
+.start,summary{display:inline-block;background:var(--green);color:var(--paper);font-weight:600;padding:12px 20px;text-decoration:none;cursor:pointer}
+.start:hover,summary:hover{text-decoration:underline;text-underline-offset:4px}
+section{max-width:735px;margin:auto;padding-block:56px}
+section+section{border-top:1px solid var(--rule)}
+table{width:100%;border-collapse:collapse;margin-block:24px}
+th,td{text-align:end;padding:12px 0;border-bottom:1px solid var(--rule);font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:start}
+th{color:var(--green);font-weight:600}
+.write{font-weight:600}
+summary{margin-block:16px}
+summary:after{content:" +"}details[open] summary:after{content:" −"}
+blockquote{margin:0;padding-inline-start:20px;color:var(--green);font-size:1.12rem}
+footer{border-top:1px solid var(--green);border-bottom:0;padding-bottom:40px}
+footer p{margin:0}
+@media(max-width:740px){
+html,body{font-size:17px}header{font-size:16px;gap:8px}nav{gap:16px}
+.author{font-size:1.3rem}.opening{grid-template-columns:minmax(0,1fr);gap:20px;padding-block:24px}
+img{width:min(72%,320px);margin:auto}
+section{padding-block:32px}th,td{font-size:.94rem}
+}
+@page{size:A4;margin:17mm}
+@media print{
+html,body{font-size:12pt;line-height:1.45;overflow:visible;background:transparent}
+header,main,footer{width:100%}
+header{padding-block:0 8pt}header nav,.start,summary{display:none}
+.opening{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);padding-block:12pt;gap:3%}
+h1{font-size:25pt;margin:6pt 0}h2{font-size:21pt;margin:6pt 0}
+.lead,.unit{margin:6pt 0}.comparison{padding-block:7pt}strong{font-size:22pt}
+section{padding-block:14pt}table{margin-block:9pt}th,td{padding:5pt 0}
+.write{padding-bottom:34pt;border-bottom:1px solid var(--rule)}
+.answer{break-before:page;border:0}footer{font-size:10pt;gap:12pt}
+a{text-decoration:none}
+}
