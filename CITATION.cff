@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the calculation and the paper on which it is based."
+title: "Egypt’s grid emission factor. One emissions total and two generation boundaries"
+type: software
+authors:
+  - family-names: Hamdy
+    given-names: Omar
+    orcid: "https://orcid.org/0009-0007-6613-8968"
+repository-code: "https://github.com/Omarhamdii87/egypt-grid-emission-factor"
+url: "https://omarhamdy.com/research/egypt-grid-emission-factor/"
+date-released: 2026-12-16
+references:
+  - type: report
+    authors:
+      - family-names: Hamdy
+        given-names: Omar
+    title: "Which grid emission factor for Egypt? A reconciled open series and a rule for choosing one"
+    year: 2026
+    url: "https://omarhamdy.com/research/egypt-grid-emission-factor/"
